@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mona Lisa – Multilingual Information</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            max-width: 650px;
+            margin: auto;
+        }
+        img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .lang-box {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Language Selector -->
+<div class="lang-box">
+    <div id="google_translate_element"></div>
+</div>
+
+<div class="container">
+    <h1>Mona Lisa</h1>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Mona_Lisa.jpg" alt="Mona Lisa Painting">
+
+    <p><b>Artist:</b> Leonardo da Vinci</p>
+    <p><b>Year:</b> 1503 – 1506</p>
+    <p><b>Medium:</b> Oil on poplar panel</p>
+    <p><b>Location:</b> Louvre Museum, Paris</p>
+
+    <p>
+        The Mona Lisa is one of the most famous paintings in the world.
+        It is admired for the subject’s mysterious smile and realistic expression.
+        The artwork attracts millions of visitors every year.
+    </p>
+</div>
+
+<!-- Google Translate Script -->
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement(
+    {pageLanguage: 'en'},
+    'google_translate_element'
+  );
+}
+</script>
+
+<script type="text/javascript"
+src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+
+</body>
+</html>
